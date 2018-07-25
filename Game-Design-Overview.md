@@ -13,6 +13,6 @@ Currently thinking of the game as broken into phases.  Current plan:
 
 
 
-## 0.2.1
+## Fluff revelation!
 
 Aha!  The central conceit just changed.  At game-start you have 100 lead and one philosopher's stone (which you found in a fluke event).  You can press the Transmute button, and get 1 gold, which is terrific, but oh noes, your PStone broke!  That should be a 1 in 1 million chance!  Goddamnit.  But bless my stars, the transmutation worked!  If you can just get enough money together to build a lab and figure out how to make another philosopher's stone, the world will be your oyster.
