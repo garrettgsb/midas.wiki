@@ -176,6 +176,20 @@ _[Halp]_
 
 _[Discuss]_: Farm-unique upgrade path possibility: water level goes down more-slowly (or reservoir is larger)
 
+
+### _[Idea]_ Alchemy Contract Lab
+
+* This industry periodically offers "jobs".
+* "Jobs" require ingredients, and maybe other shit like recipes or catalysts.  Ingredients can be locally organically sourced, or they can be imported in bunker-fuel-burning superfreighters, i.e. bought from a market.
+* when jobs are successful, they pay you money (but not enough to buy all ingredients at market at bad prices)
+  * you also get a chance (100?%) of getting a research recipe.  this might require more spending/investment, but unlocks some cool shit (upgrades?  new options?  whatever?)
+* maybe doing a job gives you the recipe for that job
+  * maybe the recipe you get isn't as efficient as it was when doing the job.
+  * maybe there's something here about borrowed catalysts for the duration of the job, which you do not keep
+
+
+
+
 ### Marketing
 
 Products may be bought(...?) and sold at market. Over time, the player gains access to more markets with greater price variety, and the relationship with individual markets may be improved. Markets each have a small number of resources that are particularly in demand, and buy/sell other resources at not-particularly-lucrative prices (described in brainstorming as "RPG equipment prices"). _[Halp]_ Markets behave differently based on their position in the game world (distance from the player's assets, distance from "hot spots?")
