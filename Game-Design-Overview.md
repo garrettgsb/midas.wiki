@@ -1,5 +1,10 @@
 # 0.2.0
 
+```diff
++ green text
+- red text
+```
+
 Currently thinking of the game as broken into phases.  Current plan:
 
 * You have one industry and one market.  Make some money.
