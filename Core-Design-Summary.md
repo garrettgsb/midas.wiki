@@ -135,11 +135,11 @@ _[Halp]_ We don't actually have the concept of "merchants," other than when we t
 
 By "Basic Industries", we mean the industries that the player can buy at the beginning.  We're still evolving exactly which those will be, but for now the plan is: Farms, Mines, Mills
 
-Basic Industries (maybe all industries) seem to be re-targetable; their target is selectable somehow. _[Idea]_ Maybe there's some delay or penalty for doing so, but the current theory is that that shouldn't be too heavy. _[Idea]_ Each Basic Industry has a list of resources it could possible select, but not all are available at all times.
+Basic Industries (maybe all industries) seem to be re-targetable; their target is selectable somehow. _[Idea]_ Maybe there's some delay or penalty for doing so, but the current theory is that that shouldn't be too heavy. _[Idea]_ Each Basic Industry has a list of resources it could possibly select, but not all are available at all times.
 
-_[Idea]_ All three Basic Industries should be balanced so that, under the conditions of early game, they are roughly equivalent in value. That is, players in the first phase of the game should gain no large advantage or disadvantage from the choices they make in this phase; it should be largely a flavour choice. This is because they're temporarily trapped into living with the choice they've made.
+All three Basic Industries should be balanced so that, under the conditions of early game, they are roughly equivalent in value. That is, players in the first phase of the game should gain no large advantage or disadvantage from the choices they make in this phase. This is because they're temporarily trapped into living with the choice they've made.
 
-
+_[Idea]_ On the other hand, Garrett wants a mine-start to play meaningfully differently from a farm-start, differently from a mill-start/smith-start/monkey-start.  Analogy with how Starcraft is fundamentally a better game than Warcraft2, because the Protoss aren't just reskinned Orcs or whatever.  This seems great, though there are some concerns.  1) Maybe that is in tension with other game design goals (handwave, handwave).  2) We're not sure exactly how the transition from 1 industry to many industries goes, but it seems like it might happen early enough to make differences moot.
 
 ### Mining
 
