@@ -1,12 +1,15 @@
 # How to use this document
 
+Let us stipulate that there are three phases in the design process: Ideation, Design, and Development.  This document is primarily concerned with the second phase, Design, though that won't be exclusive (for example, blobs of Ideation appear throughout).
+
 This is a living document, meant to capture, organize, and refine ideas for the development of Midas. Nothing is ever set in stone, but contents of this document should be thought of as "Canon-for-now," unless otherwise marked. Over time, this document is expected to become increasingly stable as brainstormy ideas converge on design decisions. In general, the document will follow this ordering:
 
 * General to specific (Setting, premise, etc. come before details about game balance and mechanics)
 * Early game to late game
 * Concrete to nebulous (Within sections, well-developed ideas come before loosey-goosey ones)
 
-Anyone involved in this project may add to the document. If you intend to make a change, please adhere to the following conventions:
+Anyone involved in this project may add to the document. If you make a change, please use the tags (listed below) as appropriate.  In general, aside from sections tagged as tentative (e.g. with with the [Idea] tag), edits should be made collectively (with consensus).
+
 
 ### Adding ideas
 
@@ -22,7 +25,10 @@ Ideas in this document will sometimes be incomplete or not of a high enough fide
 
 ### When something is actually represented in code
 
-I'm not actually sure what to do here, but it makes sense to be able to differentiate between "this is the plan" and "this is actually done."
+When we think an idea is sufficiently finalized to make a ticket, we should do that: make a ticket and ideally link the ticket.  If you write `[#1](../../issues/1)`, it'll look like this: [#1](../../issues/1)
+
+If there's code in the repo that implements an idea, especially if there's no issue for it, we can link the commit.  If you write `[4bcff63](../../commit/4bcff63)`, it'll look like this: [4bcff63](../../commit/4bcff63).  Alternately, if you write `[PR #12](../../pull/12)`, it'll look like this: [PR #12](../../pull/12).
+
 
 # Setting
 
