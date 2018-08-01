@@ -44,7 +44,7 @@ The player is a down-on-their-luck master alchemist and amateur entrepreneur.
 
 The player has obtained a Philosopher's Stone, capable of turning lead into gold. The first transmutation succeeded, but due to a miscalculation, the Philosopher's Stone exploded dramatically! Having studied the stone extensively before using it, the player is certain that a new one can be created... But it will take a tremendous amount of resources, both to create the requisite components, and to fund the research & development necessary for the intricate alchemical procedures.
 
-"Blast and tarnation, your Stone broke! That should be a 1 in 1 million chance! A pox upon it! But bless my stars, the transmutation worked! If you can just get enough money together to build a lab and figure out how to make another philosopher's stone, the world will be your oyster."
+> "Blast and tarnation, your Stone broke! That should be a 1 in 1 million chance! A pox upon it! But bless my stars, the transmutation worked! If you can just get enough money together to build a lab and figure out how to make another philosopher's stone, the world will be your oyster."
 
 
 # Challenge
