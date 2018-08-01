@@ -134,7 +134,7 @@ _[Thought]_ Currently, the abstraction for "milling" is "performing a (comparati
 
 **_[Idea]_ Alternative Mill Behavior**
 
-A Mill has a Hopper and a Wheel as inputs. While the Hopper contains an input resource, the Wheel will produce an output product as long as the it is turning. At first, turning must be done manually, but eventually a Water Wheel or Wind Vanes (etc.?) may be purchased, causing the wheel to turn automatically. Alternatively, an Apprentice, or perhaps a Beast of Burden may be assigned to do the turning. More than one Apprentice/Beast may be assigned if upgrades such as "Multiple Yokes" and "Treadmill" are purchased.
+A Mill has a Hopper and a Wheel as inputs. While the Hopper contains an input resource, the Mill will produce an output product on each tick as long as the Wheel is turning. At first, turning must be done manually, but eventually a Water Wheel or Wind Vanes (etc.?) may be purchased, causing the wheel to turn automatically. Alternatively, an Apprentice, or perhaps a Beast of Burden may be assigned to do the turning. More than one Apprentice/Beast may be assigned if upgrades such as "Multiple Yokes" and "a Treadmill" are purchased.
 
 ### Farming
 
