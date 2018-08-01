@@ -54,7 +54,7 @@ Starting from absolutely nothing (except for a small fortune in gold), the playe
 ## Initial Game Challenges
 
   * **1:** Resource gathering is toilsome
-  * **2:** Selling resources is not profitable
+  * **2:** Selling resources is not particularly lucrative
   * **3:** Limited diversity of resources makes the player sluggish to respond to market needs
     - Only one resource type can be gathered at a time (maybe _at all_ to begin with)
     - Only one category of resources can be gathered initially
@@ -87,10 +87,24 @@ Starting from absolutely nothing (except for a small fortune in gold), the playe
 ## Initial Game
 ### Assets can be upgraded
 
-At the most basic level, an asset's Tier can be increased. Doing so expends some Thalers and time to permanently increase the yield of the asset.
+At the most basic level, an asset's Tier can be increased, by expending some resources (Thalers and time?).
 
-* _[Idea]_ In addition to increasing the yield of the asset, increasing the Tier improves a secondary characteristic specific to the asset. For example, decreasing the dehydration rate of farms; Improving the prospect rate of mines; Increasing (and overlapping) the hitbox for mills.
-* _[Idea]_ Other peripheral asset upgrades are also unlocked for purchase as the game progresses. e.g. A "slurry processor" for mines, which has a chance of adding a small amount of other metals to each haul.
+The primary effect of this is to increase the productivity of the asset, along its main dimension.  Productivity increases linearly with Tier.
+
+Also, increasing the Tier improves a secondary characteristic specific to the asset. For example, decreasing the dehydration rate of farms; Improving the prospect rate of mines; Increasing (and overlapping) the hitbox for mills.  _[NB]_ : those proposals for secondary characteristics are fit to be built, but only as prototypes.
+
+Each tier also gives a Perk Point, which can be spent to buy a Perk.  Perks can usually only be bought once (maybe there are some Perks that can be bought a small number of times more than once).  Different assets have different sets of Perks, which is part of what gives them their unique heritage flavour.
+
+_[Idea]_ maybe perks have inter-perk dependencies
+
+_[Idea]_ Maybe Tier controls what perks you can do
+
+_[Idea]_ Perk idea/examples: 
+ * specializing in one resource
+ * faster cooldown time
+ * a "slurry processor" for mines, which has a chance of adding a small amount of other metals to each haul.
+
+_[Idea]_ Maybe research can unlock new perks.
 
 ### Resources can be sold at market
 
