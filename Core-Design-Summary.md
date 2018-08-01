@@ -135,7 +135,9 @@ _[Halp]_ We don't actually have the concept of "merchants," other than when we t
 
 By "Basic Industries", we mean the industries that the player can buy at the beginning.  We're still evolving exactly which those will be, but for now the plan is: Farms, Mines, Mills
 
-Basic Industries (maybe all industries) seem to be re-targetable; their target is selectable somehow. _[Idea]_ Maybe there's some delay or penalty for doing so, but the current theory is that that shouldn't be too heavy. _[Idea]_ Each Basic Industry has a list of resources it could possibly select, but not all are available at all times.
+Basic Industries (_[Idea]_ maybe all industries) are re-targetable; their target is selectable somehow.  Each Basic Industry has a list of resources it could possibly select, but not all are available at all times.
+
+_[Idea]_ Maybe there's some delay or penalty for retargeting, but the current theory is that that shouldn't be too heavy.
 
 All three Basic Industries should be balanced so that, under the conditions of early game, they are roughly equivalent in value. That is, players in the first phase of the game should gain no large advantage or disadvantage from the choices they make in this phase. This is because they're temporarily trapped into living with the choice they've made.
 
