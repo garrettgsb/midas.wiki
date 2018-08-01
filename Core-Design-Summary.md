@@ -128,11 +128,37 @@ _[Halp]_ We don't actually have the concept of "merchants," other than when we t
 
 
 ## Resource Gathering: The Four M's
+
+### Meta: Basic Industry
+
+By "Basic Industries", we mean the industries that the player can buy at the beginning.  We're still evolving exactly which those will be, but for now the plan is: Farms, Mines, Mills
+
+Basic Industries (maybe all industries) seem to be re-targetable; their target is selectable somehow. _[Idea]_ Maybe there's some delay or penalty for doing so, but the current theory is that that shouldn't be too heavy. _[Idea]_ Each Basic Industry has a list of resources it could possible select, but not all are available at all times.
+
+_[Idea]_ All three Basic Industries should be balanced so that, under the conditions of early game, they are roughly equivalent in value. That is, players in the first phase of the game should gain no large advantage or disadvantage from the choices they make in this phase; it should be largely a flavour choice. This is because they're temporarily trapped into living with the choice they've made.
+
+
+
 ### Mining
 
-_[Halp]_
+Mines produce a type of metal. Clicking on the "Mine" button does some mining, yielding a certain amount of the target resource, and consuming some of that mine's reservoir. If the reservoir is depleted, the mine's performance is severely diminished (_[Discuss]_: lower yield per success? lower success rate?). A mine may "Prospect", which adds to the reservoir.
+
+_[Discuss]_: how do we determine what the mine is going to produce? when you mine, what do you get?
+
+_[Discuss]_: Mine-unique upgrade path possibility: prospecting is more effective.
 
 ### Milling
+
+Mills represent processing materials from a raw form into some refined form. We represent this mechanically by clicking a sequence of buttons in order, thereby simulating the milling/refining process. "Higher-grade" tasks/resources require clicking more buttons in order, but have higher yield per completed sequence.
+
+The initial fluff concept for a mill is that people are bringing large batches of raw goods to be milled, and the profit is a share of the output, and thus for this level of output, no inputs are needed. _[Idea]_ On the other hand, late game, we think that maybe there's some option to switch to providing the inputs, resulting in much larger yields (but consuming the inputted resource). Maybe this is not available for all processes.
+
+_[Idea]_: Mill-unique upgrade path possibility: mill button hitboxes are larger (especially the currently-wanted button gets larger).
+
+
+
+
+#### But wait... 
 
 _[Thought]_ Currently, the abstraction for "milling" is "performing a (comparatively) complex task in sequence to produce a good." This is inconsistent with how Mills work-- It's more like how a Smith or a Workshop would work. I have two thoughts stemming from this:
   - a) Mills should maybe be renamed to Smiths, retaining current behavior
@@ -145,6 +171,8 @@ A Mill has a Hopper and a Wheel as inputs. While the Hopper contains an input re
 ### Farming
 
 _[Halp]_
+
+_[Discuss]_: Farm-unique upgrade path possibility: water level goes down more-slowly (or reservoir is larger)
 
 ### Marketing
 
