@@ -35,3 +35,23 @@ I favor Option B, for a few reasons:
 
 * Industries already have alot going on, UI-wise. What are markets going to do if _not_ handle transactions?
 * Resources don't really "live" at the industry that produced them, right? They go into a pool. So when you sell them, it makes more sense for the transaction to be between the pool and the market-- The industry can stay out of it.
+
+# Ideas
+
+## Shipping
+
+Unclear who is going to be responsible for shipping (industry or market or other), but I think more and more that there ought to be a shipping mechanic. Here is why:
+
+* I still think markets should be responsible for most of the process of selling stuff
+* I think it's interesting for the player to realize "Oh, I'm sending half-shipments. I should up my production," and then 15 minutes later think "Oh, I can no longer ship all that I'm producing. I should upgrade my wagon." That back-and-forth feels like it would create a sense of progress.
+* Early shipping should be free, then cheap. Mid-to-late shipping should seem prohibitively expensive... Until it's not. At first, the player thinks "10,000 thalers just to send one land-galleon to market?! That's insane!" then 30 minutes later think "10,000 thalers? Is that all?"
+* I feel like it's satisfying to do a bunch of mining, and then open up your "What do you want to ship?" screen, and see all the stuff that you've mined, then throw it in a wagon, and watch it go.
+* I would like the player to be able to interact with a wainwright named Wayne.
+
+## Stores/Stalls/Shopfronts
+
+Maybe the way that markets work is that you pay to set up a stall/shop in some particular market, which you ship goods to. Those goods sell automatically, based on demand relative to your set price, kind of like the selling mechanic at the very beginning of Universal Paperclips.
+
+Before the player has acquired a shop, perhaps the person doing the shipping needs to sit at market with their wheelbarrow (or whatever) selling stuff on the side of the road. That means that owning a shop frees the shipper to just drop things off and head back, instead of waiting around until goods are sold.
+
+Other shops can be set up at other markets, which can be shipped to instead, and maybe the wagon(s) can be told to drop off certain goods at certain shops, where they will sell for the best price.
