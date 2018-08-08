@@ -61,3 +61,18 @@ Maybe the way that markets work is that you pay to set up a stall/shop in some p
 Before the player has acquired a shop, perhaps the person doing the shipping needs to sit at market with their wheelbarrow (or whatever) selling stuff on the side of the road. That means that owning a shop frees the shipper to just drop things off and head back, instead of waiting around until goods are sold.
 
 Other shops can be set up at other markets, which can be shipped to instead, and maybe the wagon(s) can be told to drop off certain goods at certain shops, where they will sell for the best price.
+
+# Discussion
+
+## August 7th, 2018
+
+Stuff we agreed on:
+
+* There are multiple markets (not that the player has access to them at the start of the game)
+* Markets exist at a location (at least under the hood, if not in a way that is presented to the player)
+* There are hot spots where demand is unusually high, and cool spots where demand is unusually low
+  - Some of these hotspots are permanent, present from the time the game initializes
+  - Others are temporary, caused by player interaction
+* The player is able to search for markets in some way
+* _Probably_ upgrades are on a per-market basis, as opposed to upgrading _the_ market
+* We think shops are a good idea as fluff, and may be a good idea as a mechanic
