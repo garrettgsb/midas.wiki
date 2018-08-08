@@ -21,6 +21,12 @@ This paradigm does not obviously support the idea of different prices/goods at d
 
 The other idea is to have many different Markets, which can be thought of as physical locations, where there are a bunch of merchants hanging out, probably yelling. When they buy/sell things, they decide which specific market their things will be bought/sold at.
 
+## Options C: Many markets, one clearinghouse
+
+Markets are multiple physical locations, and some rare interactions require interacting with these individual markets.  Run-of-the-mill activities, however, are performed by interacting with a unified interface.  Presumably this means buying and selling, and presuming the unified interface just gives you the best price.
+
+This model might interact poorly with ideas listed below about bundling multiple goods into a single shipment.
+
 # Interaction with Industries
 
 ## Option A: Industries send resources to market
