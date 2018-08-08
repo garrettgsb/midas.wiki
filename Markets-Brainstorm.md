@@ -6,7 +6,7 @@ Markets have two purposes (that I can think of right now):
 
 The first is to allow players to sell the goods that they've produced. Players are incentivized to keep track of the fluctuating(...?) market value of different goods, which will guide what they choose to produce. 
 
-The second is to allow players to procure goods that they may need for alchemical recipes (or other, unforeseen purposes).
+The second is to allow players to procure goods that they may need for alchemical recipes (or other, unforeseen purposes). The player will not buy things exceedingly often, and will mostly be a producer.
 
 
 # Types 
