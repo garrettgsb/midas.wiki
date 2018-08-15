@@ -44,6 +44,10 @@ I favor Option B, for a few reasons:
 
 # Ideas
 
+## Elastic Pricing
+
+Jeremy is stoked about the idea of some item types having elastic pricing, some not. I will let him expand on the idea.
+
 ## Shipping
 
 Unclear who is going to be responsible for shipping (industry or market or other), but I think more and more that there ought to be a shipping mechanic. Here is why:
