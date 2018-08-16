@@ -165,26 +165,19 @@ _[Discuss]_: how do we determine what the mine is going to produce? when you min
 
 _[Discuss]_: Mine-unique upgrade path possibility: prospecting is more effective.
 
-### Milling
+### Smithing
 
-Mills represent processing materials from a raw form into some refined form. We represent this mechanically by clicking a sequence of buttons in order, thereby simulating the milling/refining process. "Higher-grade" tasks/resources require clicking more buttons in order, but have higher yield per completed sequence.
+Smithing represents processing coarse materials into some kind of product. We represent this process mechanically by clicking a sequence of buttons in order. "Higher-grade" tasks/resources require clicking more buttons in order, but have higher yield (_[Idea]_: Higher quality?) per completed sequence.
+
+_[Idea]_: Smith-unique upgrade path possibility: mill button hitboxes are larger (especially the currently-wanted button gets larger).
+
+
+### Mills
+
+A Mill has a Hopper and a Wheel as inputs. While the Hopper contains an input resource, the Mill will produce an output product on each tick as long as the Wheel is turning. At first, turning must be done manually, but eventually a Water Wheel or Wind Vanes (etc.?) may be purchased, causing the wheel to turn automatically. Alternatively, an Apprentice, or perhaps a Beast of Burden may be assigned to do the turning. More than one Apprentice/Beast may be assigned if upgrades such as "Multiple Yokes" and "a Treadmill" are purchased.
 
 The initial fluff concept for a mill is that people are bringing large batches of raw goods to be milled, and the profit is a share of the output, and thus for this level of output, no inputs are needed. _[Idea]_ On the other hand, late game, we think that maybe there's some option to switch to providing the inputs, resulting in much larger yields (but consuming the inputted resource). Maybe this is not available for all processes.
 
-_[Idea]_: Mill-unique upgrade path possibility: mill button hitboxes are larger (especially the currently-wanted button gets larger).
-
-
-
-
-#### But wait... 
-
-_[Thought]_ Currently, the abstraction for "milling" is "performing a (comparatively) complex task in sequence to produce a good." This is inconsistent with how Mills work-- It's more like how a Smith or a Workshop would work. I have two thoughts stemming from this:
-  - a) Mills should maybe be renamed to Smiths, retaining current behavior
-  - b) Instead or in addition, a Mill could be an Asset that works like this:
-
-**_[Idea]_ Alternative Mill Behavior**
-
-A Mill has a Hopper and a Wheel as inputs. While the Hopper contains an input resource, the Mill will produce an output product on each tick as long as the Wheel is turning. At first, turning must be done manually, but eventually a Water Wheel or Wind Vanes (etc.?) may be purchased, causing the wheel to turn automatically. Alternatively, an Apprentice, or perhaps a Beast of Burden may be assigned to do the turning. More than one Apprentice/Beast may be assigned if upgrades such as "Multiple Yokes" and "a Treadmill" are purchased.
 
 ### Farming
 
